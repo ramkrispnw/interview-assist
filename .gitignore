@@ -1,0 +1,15 @@
+# Personal data — NEVER commit. Your prep folder is private.
+prep/
+.env
+
+# Caches and runtime artifacts
+cache/
+__pycache__/
+*.pyc
+
+# Virtual envs
+.venv/
+venv/
+
+# OS
+.DS_Store
